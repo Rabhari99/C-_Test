@@ -1,0 +1,12 @@
+<Solution>
+  <Project Path="Q10_UsernameValidation/Q10_UsernameValidation.csproj" />
+  <Project Path="Q1_SecondHighest/Q1_SecondHighest.csproj" />
+  <Project Path="Q2_DuplicateElements/Q2_DuplicateElements.csproj" />
+  <Project Path="Q3_ElementFrequency/Q3_ElementFrequency.csproj" />
+  <Project Path="Q4_ReverseString/Q4_ReverseString.csproj" />
+  <Project Path="Q5_PalindromeString/Q5_PalindromeString.csproj" />
+  <Project Path="Q6_VowelConsonants/Q6_VowelConsonants.csproj" />
+  <Project Path="Q7_WordCount/Q7_WordCount.csproj" />
+  <Project Path="Q8_CharacterFrequency/Q8_CharacterFrequency.csproj" />
+  <Project Path="Q9_DuplicateCharacters/Q9_DuplicateCharacters.csproj" />
+</Solution>
